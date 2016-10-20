@@ -15,3 +15,14 @@
 - Connect a potentiometer to an analog pin and a LED to a digital pin
 - Create a sketch that reads the value from the potentiometer and makes the LED light up if it's value is less than 300.
 - Connect a buzzer and expand your program so it buzzes if the potentiometer value is more than 1000
+
+# Assignment 5
+Use a potentiometer to control how fast a LED blinks.
+- Make it blink fastest when the pot is in it's middle position and gradually slower as the pot is turned higher or lower.
+
+# Assignment 6
+Connect a buzzer and 2 buttons
+- When you press one of the buttons, buzz for 200ms
+- When you press the other button, buzz for 400ms
+Your Arduino is now a simple morse code generator
+- Modify your code so it writes a "." for a short buzz and a "-" for a long buzz in the serial monitor
