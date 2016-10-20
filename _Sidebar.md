@@ -3,3 +3,4 @@
 - [[Module 3|Module-3---millis(),-while-and-for]] - millis(), while and for
 - [[Module 4|Module-4---Functions-and-keyboard-input]] - Functions and keyboard input
 - [[Module 5|Module-5---String]] - String
+- [[Module 6|Module-6---Arrays-and-structs]] - Arrays and structs
