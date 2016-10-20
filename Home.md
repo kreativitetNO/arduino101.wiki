@@ -6,7 +6,7 @@ This "course" is based on an introductory course from the University of South-Ea
 
 The names of each module's directory and code files are "UkeXX_OppgXX". This is Norwegian for "WeekXX_ExerciseXX". If I get around to changing these names, I'll remove this paragraph ;)
 
-**To the students taking the actual course post-2016:** Don't fool yourselves by looking (or - even worse - copying) the code in this repository before making a decent attempt at solving the assignment yourself.
+**To the students taking the actual course post-2016:** Don't fool yourselves by looking (or - even worse - copying) the code in this repository before making a decent attempt at solving the assignments yourselves.
 
 **To others:** This isn't really a complete and thorough course (yet). But if I have the time and inclination, I will try to add enough information, links and other references so that it could work as a proper coding/Arduino primer. Until then, you can still benefit from this course by looking at the code and the assignment text next to each other. This isn't rocket science and it's wholly possible to understand how the simple code solves the given problem and how you could adapt it to create your own programs.
 
@@ -20,4 +20,4 @@ The code contains suggested solutions - not _the_ solution. There may be others 
 
 The Arduino software allows you to write pretty much standard C++, but most code looks like basic C. The name "C++" literally means "C with stuff added" so most things that work in C, work in C++ as well. Some people claim that if your goal is to learn C++ that you shouldn't risk picking up bad habits by learning C first. I feel that the word "shouldn't" is too strong and prefer to say: "Learn C on your way to C++ if you want, but be aware that good C isn't always good C++ and adapt accordingly".
 
-The main difference between C and C++ is that C++ is an object-orientated language where you're continually looking for ways to hide your plumbing so you can focus on the bigger picture. Most sketches are too small and basic - especially when you're beginner - to waste time and potentially memory on "bigger picture"-techniques, so most of it will be plumbing anyway.
+The main difference between C and C++ is that C++ is an object-orientated language where you're continually looking for good and practical ways to hide your plumbing so you can focus on the bigger picture. Most sketches are too small and basic - especially when you're beginner - to waste time and potentially memory on "bigger picture"-techniques, so most of it will be plumbing anyway.
