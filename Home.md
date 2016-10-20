@@ -6,7 +6,7 @@ This "course" is based on an introductory course from the University of South-Ea
 
 The names of each module's directory and code files are "UkeXX_OppgXX". This is Norwegian for "WeekXX_ExerciseXX". If I get around to changing these names, I'll remove this paragraph ;)
 
-**To the students taking this post-2016:** Don't fool yourselves by looking (or - even worse - copying) the code in this repository before making a decent attempt at solving the assignment yourself.
+**To the students taking the actual course post-2016:** Don't fool yourselves by looking (or - even worse - copying) the code in this repository before making a decent attempt at solving the assignment yourself.
 
 **To others:** This isn't really a complete and thorough course (yet). But if I have the time and inclination, I will try to add enough information, links and other references so that it could work as a proper coding/Arduino primer. Until then, you can still benefit from this course by looking at the code and the assignment text next to each other. This isn't rocket science and it's wholly possible to understand how the simple code solves the given problem and how you could adapt it to create your own programs.
 
