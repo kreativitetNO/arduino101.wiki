@@ -5,3 +5,4 @@
 - [[Module 5|Module-5---String]] - String
 - [[Module 6|Module-6---Arrays-and-structs]] - Arrays and structs
 - [[Module 7|Module-7---Addresses-and-pointers]] - Addresses and pointers
+- [[Module 8|Module-8---Interrupts,-RGB,-joystick-and-remote-control]] - Interrupts, RGB, joystick and remote control
