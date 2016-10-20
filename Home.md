@@ -7,5 +7,5 @@ Playing around with the Arduino is fun and can be a great way to teach yourself 
 And make sure you don't ruin your Arduino or any parts by not taking the necessary precautions. Don't connect 5v straight to GND. Don't wire up a LED without a resistor, and so on. When in doubt, check out the official Arduino samples and tutorials or read one of the many electronics 101 courses you can find for free online.
 
 This course consists of the following modules:
-## (Module 1 - Reading this introduction)
-## Module 2 - Variables and if-tests
+## Module 1 - Reading this introduction
+## [[Module 2 - Variables and if-tests|Module-2]]
